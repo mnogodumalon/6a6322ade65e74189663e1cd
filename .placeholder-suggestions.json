@@ -1,0 +1,45 @@
+{
+  "RestaurantsGerichteDialog.tsx": {
+    "lieferzeit": "z. B. 30–45",
+    "mindestbestellwert": "z. B. 15,00",
+    "telefon": "z. B. +49 30 12345678",
+    "webseite": "z. B. www.restaurant.de",
+    "gericht_1_name": "z. B. Pizza Margherita",
+    "gericht_1_kategorie": "Kategorie wählen",
+    "gericht_1_preis": "z. B. 8,50",
+    "gericht_2_name": "z. B. Pasta Carbonara",
+    "gericht_2_kategorie": "Kategorie wählen",
+    "gericht_2_preis": "z. B. 9,50",
+    "gericht_3_name": "z. B. Fischfilet",
+    "gericht_3_kategorie": "Kategorie wählen",
+    "gericht_3_preis": "z. B. 12,00",
+    "gericht_4_name": "z. B. Salatteller",
+    "gericht_4_kategorie": "Kategorie wählen",
+    "gericht_4_preis": "z. B. 6,50",
+    "restaurant_name": "z. B. Pizzeria Milano",
+    "beschreibung": "Restaurantbeschreibung, Besonderheiten, Zertifikate (z. B. vegetarisch, klimaneutral)…",
+    "gericht_5_name": "z. B. Tiramisu",
+    "gericht_5_kategorie": "Kategorie wählen",
+    "gericht_5_preis": "z. B. 4,50",
+    "weitere_gerichte": "Weitere Speisen, Getränke, Allergen-Hinweise…"
+  },
+  "BestellrundenDialog.tsx": {
+    "titel": "z. B. Mittag Freitag",
+    "restaurant": "Restaurant aus Liste wählen",
+    "bestellschluss": "Wann schließt die Bestellung?",
+    "lieferdatum": "Wann kommt die Lieferung?",
+    "organisator_vorname": "z. B. Maria",
+    "organisator_nachname": "z. B. Schmidt",
+    "hinweise": "Lieferadresse, Sonderregeln, Zahlungsinfo…"
+  },
+  "EinzelbestellungenDialog.tsx": {
+    "bestellrunde": "Bestellrunde wählen",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "bestellte_gerichte": "Gericht-Nummern, Mengen, z. B. Gericht 1×1, Gericht 2×2…",
+    "sonderwuensche": "Allergien, Zutaten-Änderungen, Unverträglichkeiten…",
+    "gesamtbetrag": "z. B. 18,00",
+    "zahlungsstatus": "Zahlungsart wählen",
+    "anmerkungen": "Weitere Wünsche, Besonderheiten, Notizen…"
+  }
+}

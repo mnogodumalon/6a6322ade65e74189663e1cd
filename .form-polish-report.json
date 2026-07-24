@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "RestaurantsGerichteDialog": {
+      "placeholders_set": 21,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten für Restaurantprofile und Speisekarte. Keine Datumspaar, keine Applookup-Preisketten, keine Mengen zur Multiplikation. Jede Preis ist ein eigenständiges Menu-Item, nicht Teil einer Gesamtkosten-Berechnung."
+    },
+    "BestellrundenDialog": {
+      "placeholders_set": 7,
+      "defaults_keys": ["bestellschluss", "lieferdatum"],
+      "computed_keys": [],
+      "reason": "Zeitliche Planung einer Sammelbestellung. Das Datumspaar (bestellschluss, lieferdatum) markiert nur Meilensteine — nicht Basis für Dauer-Multiplikation wie bei Aufenthalten. Kein Gesamtkosten-Feld, keine Applookup-Preis-Kette. Defaults nur für die Meilesteine selbst (heute → Bestellschluss, +3 Tage → Lieferzeit)."
+    },
+    "EinzelbestellungenDialog": {
+      "placeholders_set": 8,
+      "defaults_keys": ["zahlungsstatus"],
+      "computed_keys": [],
+      "reason": "Einzelbestellungen mit manuell eingegebenem Gesamtbetrag. Die Posten sind Freitext-Textarea, nicht strukturierte Multilookup — daher kein computed möglich (würde nur 0 liefern). Zahlungsstatus: Default auf 'offen' (erstes Status-Lookup)."
+    }
+  }
+}
