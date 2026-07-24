@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconShoppingCartPlus, IconShoppingCartCheck } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -35,6 +36,8 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/bestellrunde-starten', label: 'Bestellrunde starten', icon: IconShoppingCartPlus, description: 'Restaurant wählen, Runde anlegen & Bestellungen erfassen' },
+  { path: '/intents/bestellrunde-abschliessen', label: 'Runde abschließen', icon: IconShoppingCartCheck, description: 'Zahlungsstatus prüfen & Bestellrunde abschließen' },
   // </custom:intents>
 ];
 
@@ -45,4 +48,4 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;

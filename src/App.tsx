@@ -15,6 +15,8 @@ import BestellrundenDetailPage from '@/pages/BestellrundenDetailPage';
 import EinzelbestellungenPage from '@/pages/EinzelbestellungenPage';
 import EinzelbestellungenDetailPage from '@/pages/EinzelbestellungenDetailPage';
 // <custom:imports>
+const BestellrundeStartenPage = lazy(() => import('@/pages/intents/BestellrundeStartenPage'));
+const BestellrundeAbschliessenPage = lazy(() => import('@/pages/intents/BestellrundeAbschliessenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -40,6 +42,8 @@ export default function App() {
                 <Route path="admin" element={<AdminPage />} />
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 {/* <custom:routes> */}
+                <Route path="intents/bestellrunde-starten" element={<Suspense fallback={null}><BestellrundeStartenPage /></Suspense>} />
+                <Route path="intents/bestellrunde-abschliessen" element={<Suspense fallback={null}><BestellrundeAbschliessenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
